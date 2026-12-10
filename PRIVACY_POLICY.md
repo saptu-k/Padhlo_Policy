@@ -36,4 +36,5 @@ You are always in full control of your study records:
 Version 1 of Padhlo displays **no advertisements** and includes no advertising SDKs. If optional non-intrusive advertising is introduced in a future version, it will strictly comply with Google Play Developer & Families policies, enforce non-personalized child-safe ad treatment, and never appear during active focus sessions or session completion screens.
 
 ## 6. Contact
-If you have questions regarding this Privacy Policy, please contact the developer via the support email listed on the Google Play Store listing.
+If you have questions regarding this Privacy Policy, please contact the developer via the support email:
+Email: saptu.k@gmail.com
