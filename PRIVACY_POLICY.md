@@ -2,7 +2,6 @@
 
 **Effective Date:** December 2026  
 **Application:** Padhlo – Smart Study Planner & Focus Timer  
-**Package ID:** `com.saptu.padhlo`
 
 ## 1. Overview
 Padhlo is built as a private, offline-first personal study companion. We respect the privacy of students of all ages and design Padhlo to work completely on-device without requiring an account or cloud login.
